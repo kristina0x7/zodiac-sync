@@ -1,0 +1,16 @@
+﻿ bin/
+ obj/
+ 
+ .idea/
+ 
+ *.user
+ *.suo
+ *.vscode/
+ 
+ *.nupkg
+ packages/
+ 
+ *.log
+ 
+ .DS_Store
+ Thumbs.db
