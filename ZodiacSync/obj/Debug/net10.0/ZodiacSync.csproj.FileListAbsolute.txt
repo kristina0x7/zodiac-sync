@@ -1,0 +1,14 @@
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\bin\Debug\net10.0\ZodiacSync.exe
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\bin\Debug\net10.0\ZodiacSync.deps.json
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\bin\Debug\net10.0\ZodiacSync.runtimeconfig.json
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\bin\Debug\net10.0\ZodiacSync.dll
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\bin\Debug\net10.0\ZodiacSync.pdb
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\obj\Debug\net10.0\ZodiacSync.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\obj\Debug\net10.0\ZodiacSync.AssemblyInfoInputs.cache
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\obj\Debug\net10.0\ZodiacSync.AssemblyInfo.cs
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\obj\Debug\net10.0\ZodiacSync.csproj.CoreCompileInputs.cache
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\obj\Debug\net10.0\ZodiacSync.dll
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\obj\Debug\net10.0\refint\ZodiacSync.dll
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\obj\Debug\net10.0\ZodiacSync.pdb
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\obj\Debug\net10.0\ZodiacSync.genruntimeconfig.cache
+C:\Users\Kristina0x7\RiderProjects\zodiac-sync\ZodiacSync\obj\Debug\net10.0\ref\ZodiacSync.dll
