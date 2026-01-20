@@ -1,16 +1,22 @@
-﻿ bin/
- obj/
- 
- .idea/
- 
- *.user
- *.suo
- *.vscode/
- 
- *.nupkg
- packages/
- 
- *.log
- 
- .DS_Store
- Thumbs.db
+﻿# Build results
+bin/
+obj/
+
+# Rider IDE
+.idea/
+
+# Visual Studio
+*.user
+*.suo
+*.vscode/
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
